@@ -105,6 +105,7 @@ InitTestScene*.unity*
 projectDenver/.idea/*
 aspenTools/python/.idea/*
 Library
+Temp
 
 
 # Auto-generated scenes by play mode tests
